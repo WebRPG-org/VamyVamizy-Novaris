@@ -1,22 +1,12 @@
 {
-  "name": "novaris-website-builder",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "description": "A browser-based website building course served by Express and EJS.",
-  "scripts": {
-    "start": "node app.js",
-    "dev": "node --watch app.js"
-  },
-  "dependencies": {
-    "dotenv": "^18.0.10",
-    "ejs": "^3.1.10",
-    "express": "^5.1.0",
-    "express-session": "^1.19.0",
-    "socket.io": "^4.8.4",
-    "sqlite3": "^6.0.1"
-  },
-  "engines": {
-    "node": ">=18"
-  }
+    "name": "rmmz-game",
+    "main": "index.html",
+    "chromium-args": "--force-color-profile=srgb --disable-devtools",
+    "window": {
+        "title": "Project1",
+        "width": 816,
+        "height": 624,
+        "position": "center",
+        "icon": "icon/icon.png"
+    }
 }
